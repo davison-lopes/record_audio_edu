@@ -45,9 +45,13 @@ class _RecordingScreenState extends ConsumerState<RecordingScreen> {
           title: const Text(
             "Sound Record",
             style: TextStyle(
+              color: Colors.white,
               fontSize: 22,
               fontWeight: FontWeight.w600,
             ),
+          ),
+          iconTheme: IconThemeData(
+            color: Colors.white, // muda a cor do ícone de voltar
           ),
         ),
         extendBodyBehindAppBar: true,

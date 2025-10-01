@@ -1,10 +1,14 @@
 import 'package:floating_action_bubble/floating_action_bubble.dart';
 import 'package:flutter/material.dart';
-import 'package:sound/screens/AudioEffectsScreen.dart';
+import 'package:get/get.dart';
+import 'package:get/get_core/src/get_main.dart';
+
 import 'package:sound/screens/AudioTheoryScreen.dart';
 import 'package:sound/screens/all_recordings_screen.dart';
 import 'package:sound/screens/components/build_record_count.dart';
 import 'package:sound/screens/init_screen.dart';
+import 'package:sound/screens/quiz/quiz_screen.dart';
+
 import 'package:sound/utils/app_colors.dart';
 
 
@@ -65,19 +69,19 @@ class _HomePageState extends State<HomePage>
         floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,
         floatingActionButton: FloatingActionBubble(
           items: <Bubble>[
+
             Bubble(
-              title: "Library",
+              title: "AudioQuiz",
               iconColor: Colors.white,
               bubbleColor: AppColors.secondaryColor,
-              icon: Icons.library_books_rounded,
-              titleStyle: const TextStyle(fontSize: 13, color: Colors.white),
+              icon: Icons.help_outline,
+              titleStyle: TextStyle(fontSize: 13, color: Colors.white),
               onPress: () {
-                Navigator.of(context).push(
-                  MaterialPageRoute(
-                    builder: (_) =>  const AllRecordingsScreen(),
-                  ),
-                );
+                    Get.to(QuizScreen());
+
+
                 _animationController!.reverse();
+
               },
             ),
             Bubble(
@@ -96,6 +100,22 @@ class _HomePageState extends State<HomePage>
 
               },
             ),
+            Bubble(
+              title: "Library",
+              iconColor: Colors.white,
+              bubbleColor: AppColors.secondaryColor,
+              icon: Icons.library_books_rounded,
+              titleStyle: const TextStyle(fontSize: 13, color: Colors.white),
+              onPress: () {
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (_) =>  const AllRecordingsScreen(),
+                  ),
+                );
+                _animationController!.reverse();
+              },
+            ),
+
 
 
           ],

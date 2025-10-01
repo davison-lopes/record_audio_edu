@@ -20,7 +20,7 @@ class AppLogo extends StatelessWidget {
           ),
           children: <TextSpan>[
             TextSpan(
-              text: 'Record',
+              text: 'Edu',
               style: TextStyle(
                 color: AppColors.secondaryColor,
                 fontSize: 20,

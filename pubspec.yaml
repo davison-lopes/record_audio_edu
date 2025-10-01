@@ -50,6 +50,8 @@ dependencies:
   audio_waveforms: ^1.3.0
   flutter_audio_waveforms: ^1.2.1+8
   waveform_flutter: ^1.2.0
+  get: ^4.7.2
+  flutter_svg: ^2.2.1
 
 
 dev_dependencies:
@@ -107,4 +109,6 @@ flutter:
   assets:
     - assets/image/mic.png
     - assets/image/record.png
+    - assets/icons/bg.svg
+    - assets/icons/clock.svg
 

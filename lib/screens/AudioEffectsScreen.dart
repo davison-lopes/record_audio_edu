@@ -128,7 +128,7 @@ class _AudioEffectsScreenState extends State<AudioEffectsScreen> {
     final duration = player.duration ?? Duration.zero;
 
     return Scaffold(
-      appBar: AppBar(title: const Text("Brincar com Áudio")),
+      appBar: AppBar(title: const Text("Praticar Efeitos de Áudio"), backgroundColor: Theme.of(context).primaryColor,),
       body: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(

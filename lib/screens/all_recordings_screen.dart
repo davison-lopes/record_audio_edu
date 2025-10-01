@@ -31,7 +31,15 @@ class _AllRecordingsScreenState extends ConsumerState<AllRecordingsScreen> {
       appBar: AppBar(
         toolbarHeight: 80,
         backgroundColor: AppColors.primaryColorBlured,
-        title: const Text("Sound Record"),
+        title: const Text("Sound Edu",
+          style: TextStyle(
+            color: Colors.white,
+            fontSize: 20,
+            fontWeight: FontWeight.w600,
+          ),),
+        iconTheme: IconThemeData(
+          color: Colors.white, // muda a cor do ícone de voltar
+        ),
         centerTitle: true,
           bottom: const PreferredSize(
           preferredSize: Size.zero,

@@ -9,7 +9,7 @@ class AudioTheoryScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Teoria do Áudio"),
+        title: const Text("AudioEdu"),
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16),
